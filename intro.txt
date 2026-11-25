@@ -1,0 +1,13 @@
+“Hi, I’m Fahad Ali Khan. I’m a software engineer based in Lahore, and I mostly work in JavaScript and TypeScript.
+
+On the frontend, I use Next.js with Tailwind CSS. Give me a Figma design and I can build it out so it looks right and works on mobile, tablet, and desktop. 
+
+I also know when to use server components in Next.js and when you actually need client ones.
+
+On the backend, it’s NestJS, Postgres, and Redis,
+
+I have deployment expertise with AWS using AWS Elastic container service and I have implemented CI/CD using github actions.
+
+I studied [degree] at [university], and I graduated in [year].
+
+
