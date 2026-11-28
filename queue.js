@@ -23,7 +23,7 @@ class Queue {
 		}
 		this.size++;
 		return newNode;
-	}
+	} 
 	pop() {
 		if (!this.first) return;
 		const currentFirst = this.first;
