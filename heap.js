@@ -31,10 +31,13 @@ class MaxBinaryHeap {
 		if (this.values.length === 0) {
 			return;
 		}
+		const maxValue = this.values.pop();
+		if (this.values.length === 1) {
+			return maxValue;
+		}
 		const firstElementIndex = 0;
 		const lastElementIndex = this.values.length - 1;
 		this.#swap(firstElementIndex, lastElementIndex);
-		const maxValue = this.values.pop();
 
 		let index = 0;
 		while (true) {
@@ -50,9 +53,7 @@ class MaxBinaryHeap {
 		let maxIndex = null;
 		const value = this.values[index];
 		const firstChildIndex = this.#getFristChildIndex(index);
-		if (firstChildIndex >= this.values.length) {
-			return { maxValue, maxIndex };
-		}
+		if (firstChildIndex === null) return { maxValue, maxIndex };
 		const firstChild = this.values[firstChildIndex];
 		const secondChildIndex = firstChildIndex + 1;
 		const secondChild = this.values[secondChildIndex];
@@ -67,7 +68,11 @@ class MaxBinaryHeap {
 		return { maxValue, maxIndex };
 	}
 	#getFristChildIndex(index) {
-		return 2 * index + 1;
+		const childIndex = 2 * index + 1;
+		if (childIndex >= this.values.length) {
+			return null;
+		}
+		return childIndex;
 	}
 }
 
@@ -79,6 +84,11 @@ heap.insert(18);
 heap.insert(27);
 heap.insert(12);
 heap.insert(55);
+heap.display();
+heap.remove();
+heap.remove();
+heap.display();
+heap.remove();
 heap.display();
 heap.remove();
 heap.display();

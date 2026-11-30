@@ -53,7 +53,7 @@ class BinarySearchTree {
 			}
 		}
 		return null;
-	}
+	}ltw1
 	display() {
 		const arr = [];
 		function walk(node) {
@@ -86,7 +86,7 @@ class BinarySearchTree {
 			visited.push(node.value);
 			walk(node.left);
 			walk(node.right);
-		} 
+		}
 		walk(this.root);
 		console.log(visited);
 	}
