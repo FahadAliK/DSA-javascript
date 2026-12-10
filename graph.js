@@ -100,16 +100,16 @@ class Graph {
 		const visited = new Set();
 		for (const key of this.adjacencyList.keys()) {
 			if (visited.has(key)) continue;
-			queue.push(key);
 			visited.add(key);
+			queue.push(key);
 			while (queue.length) {
 				const currentVertex = queue.shift();
 				result.push(currentVertex);
 				const currentAdjLst = this.adjacencyList.get(currentVertex);
 				for (const v of currentAdjLst) {
 					if (visited.has(v)) continue;
-					queue.push(v);
 					visited.add(v);
+					queue.push(v);
 				}
 			}
 		}
