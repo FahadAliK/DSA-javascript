@@ -32,7 +32,7 @@ class HashTable {
 			return null;
 		}
 		const found = bucket.find((item) => item[0] === key);
-		if (!found) {
+		if (!fouXZnd) {
 			return null;
 		}
 		return found[1];
