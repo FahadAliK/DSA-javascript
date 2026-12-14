@@ -6,10 +6,13 @@ class Node {
 	}
 }
 
-class PriorityQueue {
+export class PriorityQueue {
 	constructor() {
 		this.values = [];
 		this.sequence = 0;
+	}
+	get length() {
+		return this.values.length;
 	}
 	insert(value, priority) {
 		const newNode = new Node(value, priority);
@@ -32,9 +35,6 @@ class PriorityQueue {
 		const lastElementIndex = this.values.length - 1;
 		this.#swap(firstElementIndex, lastElementIndex);
 		const minValue = this.values.pop();
-		if (this.values.length === 1) {
-			return minValue;
-		}
 		let index = 0;
 		while (true) {
 			const minIndex = this.#getMinChild(index);
@@ -97,24 +97,24 @@ class PriorityQueue {
 	}
 }
 
-const pQueue = new PriorityQueue();
-pQueue.display();
-pQueue.insert('First Element', 1);
-pQueue.insert('Second Element', 1);
-pQueue.insert('Third Element', 1);
-pQueue.display();
-pQueue.remove();
-pQueue.display();
-pQueue.remove();
-pQueue.display();
-pQueue.remove();
-pQueue.display();
-pQueue.insert('First Element With 3 priority', 3);
-pQueue.insert('Second Element With 2 priority', 2);
-pQueue.insert('Third Element With 1 priority', 1);
-pQueue.remove();
-pQueue.display();
-pQueue.remove();
-pQueue.display();
-pQueue.remove();
-pQueue.display();
+// const pQueue = new PriorityQueue();
+// pQueue.display();
+// pQueue.insert('First Element', 1);
+// pQueue.insert('Second Element', 1);
+// pQueue.insert('Third Element', 1);
+// pQueue.display();
+// pQueue.remove();
+// pQueue.display();
+// pQueue.remove();
+// pQueue.display();
+// pQueue.remove();
+// pQueue.display();
+// pQueue.insert('First Element With 3 priority', 3);
+// pQueue.insert('Second Element With 2 priority', 2);
+// pQueue.insert('Third Element With 1 priority', 1);
+// pQueue.remove();
+// pQueue.display();
+// pQueue.remove();
+// pQueue.display();
+// pQueue.remove();
+// pQueue.display();
